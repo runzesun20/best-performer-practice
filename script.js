@@ -31,6 +31,7 @@ form.addEventListener('submit', function(event){
         }
         resultList.appendChild(li)
     })
+    
     resultBox.classList.remove('hidden')
 
 })
